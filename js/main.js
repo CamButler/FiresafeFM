@@ -242,7 +242,7 @@
     function fail(msg) {
       // Keep every answer; offer a retry (the Send button) and the direct contact details.
       statusEl.className = "form-status err";
-      statusEl.innerHTML = esc(msg) + " Your answers are kept – press <b>Send enquiry</b> to try again, or call <a href=\"tel:07821201452\">07821 201452</a>.";
+      statusEl.innerHTML = esc(msg) + " Your answers are kept – press <b>Send enquiry</b> to try again, or call <a href=\"tel:07427606008\">07427 606 008</a>.";
     }
     function finish() {
       form.hidden = true;

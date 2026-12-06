@@ -544,3 +544,4 @@ body.dropdown-open .nav-backdrop { opacity: 1; pointer-events: auto; }
   .call-line { display: block; }
 }
 [hidden] { display: none !important; }
+.call-card .call-alt { font-size: .98rem; opacity: .92; margin-bottom: 6px; }
