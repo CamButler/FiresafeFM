@@ -126,6 +126,7 @@
       $("wiz-mobile-step").innerHTML = "<b>Step " + n + " of 4</b> / " + esc(stepNames[n - 1]) +
         '<span class="bars">' + [1, 2, 3, 4].map(function (k) { return '<i class="' + (k <= n ? "on" : "") + '"></i>'; }).join("") + "</span>";
       btnBack.hidden = n === 1;
+      var nl = btnNext.firstChild; if (nl && nl.nodeType === 3) nl.nodeValue = (n === 3 ? "Continue to contact details " : "Continue ");
       btnNext.hidden = n === 4;
       btnSend.hidden = n !== 4;
       btnNext.firstChild.nodeValue = n === 3 ? "Continue to contact details " : "Continue ";
